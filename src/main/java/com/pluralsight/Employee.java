@@ -1,23 +1,28 @@
 package com.pluralsight;
 
+
 public class Employee {
-    private String employeeId;
+    private int employeeId;
     private String name;
     private double hoursWorked;
     private double payRate;
 
-    public Employee(String employeeId, String name, double hoursWorked, double payRate) {
+    public Employee(int employeeId, String name, double hoursWorked, double payRate) {
         this.employeeId = employeeId;
         this.name = name;
         this.hoursWorked = hoursWorked;
         this.payRate = payRate;
     }
 
-    public String getEmployeeId() {
+    public double getGrossPay() {
+        return payRate * hoursWorked;
+    }
+
+    public int getEmployeeId() {
         return employeeId;
     }
 
-    public void setEmployeeId(String employeeId) {
+    public void setEmployeeId(int employeeId) {
         this.employeeId = employeeId;
     }
 
@@ -44,10 +49,4 @@ public class Employee {
     public void setPayRate(double payRate) {
         this.payRate = payRate;
     }
-
-  public double getGrossPay(){
-        double grossPay = hoursWorked * payRate;
-        return grossPay;
-  }
 }
-
