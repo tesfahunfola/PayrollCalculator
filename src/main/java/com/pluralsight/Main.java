@@ -8,6 +8,7 @@ public class Main {
     public static void main(String[] args) {
         String filePath = "employeesData.csv"; // make sure the file is in your run working directory
 
+
         // try-with-resources automatically closes the reader
         try (BufferedReader br = new BufferedReader(new FileReader(filePath))) {
 
