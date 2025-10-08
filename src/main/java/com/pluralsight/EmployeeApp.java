@@ -1,14 +1,13 @@
 package com.pluralsight;
 
-
 import java.io.BufferedReader;
 import java.io.FileReader;
 import java.io.IOException;
 
-public class Main {
+public class EmployeeApp {
     public static void main(String[] args) {
         try {
-            FileReader fileReader = new FileReader("files/DataFiles/employees.csv");
+            FileReader fileReader = new FileReader("employeesData.csv");
             BufferedReader bufferedReader = new BufferedReader(fileReader);
             bufferedReader.readLine();
             String employeeString;
